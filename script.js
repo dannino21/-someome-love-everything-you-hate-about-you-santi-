@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const AUDIO_SRC = './assets/musica.mp3';
+  const AUDIO_SRC = 'musica.mp3';
 
   const TARGET_VOLUME = 0.65;
   const FADE_DURATION_MS = 1100;
